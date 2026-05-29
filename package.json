@@ -1,0 +1,13 @@
+{
+  "name": "food_delivery_app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FoodieGo — Flutter food delivery app",
+  "scripts": {
+    "start": "flutter run -d chrome",
+    "start:release": "flutter run -d chrome --release",
+    "start:windows": "flutter run -d windows",
+    "build": "flutter build web",
+    "test": "flutter test"
+  }
+}
